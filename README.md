@@ -1,103 +1,109 @@
 
-<!-- ========== PROFILE INTRODUCTION ========== -->
+<!-- ================= HEADER ================= -->
 
 <h1 align="center">Hi 👋, I'm C S Amrutha</h1>
 
-<h3 align="center">
-  Aspiring AI/ML Engineer | Python Developer | Software Developer
-</h3>
+<h3 align="center">Aspiring AI/ML Engineer | Python Developer | Software Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Developer;AI+%26+Machine+Learning+Enthusiast;Generative+AI+Explorer;Backend+%26+Full+Stack+Developer;Building+Real-World+Projects" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+LLMs;Python+%26+Backend+Development;Learning+and+Building+Every+Day" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amruthacs2005&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/amruthacs2005?label=Followers&style=social" alt="GitHub followers"/>
+  <img src="https://komarev.com/ghpvc/?username=amruthacs2005&label=Profile%20Views&color=blue&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/amruthacs2005?style=flat-square&label=Followers" />
 </p>
 
 ---
 
-<!-- ========== ABOUT ME ========== -->
+<!-- ================= ABOUT ================= -->
 
 ## 👩‍💻 About Me
 
-- 🎓 Final-year B.Tech Information Technology student at Garden City University, Bangalore.
-- 📅 Expected Graduation: 2027.
-- 💻 Software Developer Intern at DRDO-CABS, Bengaluru.
+- 🎓 Final-year B.Tech Information Technology student at Garden City University.
+- 📅 Graduation Year: 2027 | CGPA: 8.7/10.
+- 💼 Software Developer Intern at DRDO-CABS, Bengaluru.
 - 🚀 Virtual Intern at Infosys Springboard Internship 7.0.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Generative AI.
-- 🐍 Experienced in Python, C++, FastAPI and backend development.
+- 🤖 Interested in AI, Machine Learning and Generative AI.
+- 💻 Experienced in Python, C++, FastAPI and software development.
 - 🧠 Exploring LLMs, LangGraph, NLP and Multi-Agent Systems.
 - 🎯 Aspiring AI/ML Engineer and Software Developer.
 - 📍 Bangalore, India.
 
 ---
 
-<!-- ========== TECHNICAL SKILLS ========== -->
+<!-- ================= SKILLS ================= -->
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
 </p>
 
 ### AI & Machine Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
 
-### Databases
+### Databases & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </p>
 
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-</p>
-
-**Other Skills:** REST APIs, UDP Socket Programming, Qt, pytest, Unit Testing, Debugging, Agile.
+**Core CS:** Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, SDLC.
 
 ---
 
-<!-- ========== EXPERIENCE ========== -->
+<!-- ================= EXPERIENCE ================= -->
 
 ## 💼 Experience
 
-### 🔹 Software Developer Intern — DRDO-CABS
-
+### Software Developer Intern | DRDO – CABS
 **Bengaluru | September 2026 – Present**
 
 - Developed C++ and Qt applications involving UDP socket communication.
 - Designed sender and receiver applications using client-server architecture.
 - Implemented serialization and deserialization of structured messages.
-- Tested communication and data exchange between networked applications.
+- Tested end-to-end communication between networked applications.
 - Gained experience in interface specifications, system integration and software verification.
 
-### 🔹 Virtual Intern — Infosys Springboard Internship 7.0
-
+### Virtual Intern | Infosys Springboard Internship 7.0
 **August 2026 – October 2026**
 
 - Participated in a four-milestone software development internship.
@@ -107,121 +113,130 @@
 
 ---
 
-<!-- ========== PROJECTS ========== -->
+<!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
-### 1. AutoDevOps AI
+### 1. 🤖 AutoDevOps AI
+**AI-Powered Software Debugging and Automation**
 
-AI-powered software debugging and development automation platform.
+Designed a six-agent software debugging workflow using LangGraph and Gemini API.
 
-- Designed a six-agent workflow using LangGraph and Gemini API.
-- Implemented repository analysis, debugging, patch proposals, testing, review and reporting.
-- Developed a React-based interface to demonstrate agent activities.
+- Repository analysis and debugging.
+- Automated patch proposals and testing.
+- Code review and reporting workflow.
+- React-based interface for agent activities.
 
-**Tech Stack:** Python, LangGraph, Gemini API, React, pytest.
+**Technologies:** Python | LangGraph | Gemini API | React | pytest
 
-### 2. DocuTrust AI
-
-AI-powered document intelligence and verification platform.
-
-- Developed Python backend services.
-- Implemented FastAPI endpoints for document upload, processing, storage and querying.
-- Integrated MySQL for document data management.
-
-**Tech Stack:** Python, FastAPI, MySQL, REST APIs.
-
-### 3. AI Resume Screening System
-
-An NLP-based application for automated resume screening and candidate ranking.
-
-- Extracts text from PDF resumes.
-- Implements keyword matching and TF-IDF-based similarity scoring.
-- Ranks candidates based on job-description relevance.
-- Built an interactive Streamlit interface.
-
-**Tech Stack:** Python, Streamlit, Scikit-learn, NLP.
-
-### 4. Gamified Physiotherapy Tracker
-
-A computer-vision-based exercise tracking application.
-
-- Developed real-time exercise tracking using OpenCV and MediaPipe.
-- Implemented repetition counting and gamified progress tracking.
-- Built a Flask-based interface.
-
-**Tech Stack:** Python, OpenCV, MediaPipe, Flask.
+🔗 [View Repository](https://github.com/amruthacs2005/AutoDevOps-AI-)
 
 ---
 
-<!-- ========== CERTIFICATIONS ========== -->
+### 2. 📄 DocuTrust AI
+**Document Intelligence and Verification Platform**
+
+- Developed Python backend services.
+- Implemented FastAPI endpoints for document upload and processing.
+- Integrated document storage and querying.
+- Worked with MySQL and REST APIs.
+
+**Technologies:** Python | FastAPI | MySQL | REST APIs
+
+🔗 [View Repository](https://github.com/amruthacs2005/DocuTrust-AI-Assistant)
+
+---
+
+### 3. 🧠 AI Resume Screening System
+**NLP-Based Resume Screening and Ranking**
+
+- Extracts text from PDF resumes.
+- Uses keyword matching and TF-IDF-based similarity scoring.
+- Ranks candidates based on job-description relevance.
+- Developed an interactive Streamlit interface.
+
+**Technologies:** Python | Streamlit | Scikit-learn | NLP
+
+🔗 [View Repository](https://github.com/amruthacs2005/AI-Resume-Screening-System)
+
+---
+
+### 4. 🏋️ Gamified Physiotherapy Tracker
+**Computer Vision-Based Exercise Tracking**
+
+- Developed real-time exercise tracking using OpenCV and MediaPipe.
+- Implemented repetition counting.
+- Added gamified progress tracking.
+- Built a Flask-based interface.
+
+**Technologies:** Python | OpenCV | MediaPipe | Flask
+
+🔗 [View Repository](https://github.com/amruthacs2005/Gamified-Physiotherapy-Tracker)
+
+---
+
+### 5. 🌱 Smart Farmer Cold Storage
+**Smart Agriculture and Storage Management Platform**
+
+- Developed features for cold-storage management.
+- Worked on spoilage prediction and monitoring concepts.
+- Designed dashboards and data visualization.
+- Explored AI-assisted storage and selling recommendations.
+
+**Technologies:** React | JavaScript | Python | Tailwind CSS
+
+🔗 [Find Repository](https://github.com/amruthacs2005?tab=repositories)
+
+---
+
+<!-- ================= CERTIFICATIONS ================= -->
 
 ## 🎓 Certifications
 
-- Artificial Intelligence & Machine Learning with Python — Venura Tech.
-- GenAI Powered Data Analytics Job Simulation — Tata Group (Forage).
-- Pragati: Path to Future — Infosys Springboard.
-- Unstop CLUBVERSE 2026 — Certificate of Participation.
+- Artificial Intelligence & Machine Learning with Python – Venura Tech.
+- GenAI Powered Data Analytics Job Simulation – Tata Group (Forage).
+- Pragati: Path to Future – Infosys Springboard.
+- Unstop CLUBVERSE 2026 – Certificate of Participation.
 
 ---
 
-<!-- ========== GITHUB STATISTICS ========== -->
+<!-- ================= GITHUB STATS ================= -->
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=amruthacs2005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amruthacs2005&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=amruthacs2005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amruthacs2005&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=amruthacs2005&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img width="65%" src="https://streak-stats.demolab.com?user=amruthacs2005&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-<!-- ========== CONTRIBUTION GRAPH ========== -->
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amruthacs2005&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
-</p>
-
----
-
-<!-- ========== TROPHIES ========== -->
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amruthacs2005&theme=tokyonight&no-frame=true&margin-w=10" alt="GitHub Trophies"/>
-</p>
-
----
-
-<!-- ========== CONNECT ========== -->
+<!-- ================= CONNECT ================= -->
 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/c-s-amrutha-0121b1315/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/amruthacs2005">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="mailto:csamrutha18@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+<a href="https://www.linkedin.com/in/c-s-amrutha-0121b1315/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/amruthacs2005">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="mailto:csamrutha18@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
 </p>
 
 ---
 
-<h3 align="center">
-  💡 "Building, Learning and Innovating One Project at a Time."
-</h3>
+<h3 align="center">💡 "Building, Learning and Innovating One Project at a Time."</h3>
 
 <p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
+⭐ Thanks for visiting my profile! Let's connect and build something amazing.
 </p>
